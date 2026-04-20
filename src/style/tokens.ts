@@ -1,0 +1,16 @@
+export const colors = {
+  primary: "#5B58EB",
+  primaryHover: "#4845D4",
+  secondary: "#E8E8F0",
+  white: "#FFFFFF",
+  black: "#111111",
+  dark: "#1A1A1A",
+  gray: "#888888",
+  lightGray: "#F2F2F7",
+  inputBg: "#F5F5F5",
+  error: "#FF3B30",
+  border: "#E0E0E0",
+  activeLine: "#1A1A1A",
+  inactiveLine: "#D0D0D0",
+  focusedLine: "#5B58EB",
+};
